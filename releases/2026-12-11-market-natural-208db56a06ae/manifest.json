@@ -1,0 +1,649 @@
+{
+  "version": "2026-12-11-market-natural-208db56a06ae",
+  "assets": [
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-common-common-1024.png",
+      "sha256": "d58e67022dbc6edff649c978f04dbb6286703a1c7858e04a78a113aac0b165b6",
+      "bytes": 659088,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-common-common-200.png",
+      "sha256": "1a176e4154dbb08ab48d3770d0744171080acfdc8b36b0cd320670546219fecd",
+      "bytes": 37641,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-epic-epic-1024.png",
+      "sha256": "7a97aea9e0beed499265964c936d7aa81b91263d0e4ff16e9066928e075257a7",
+      "bytes": 636835,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-epic-epic-200.png",
+      "sha256": "03c36951580e4c05c230ab1a8dbde71dece1f18351e1bcc400ea64a2504666a0",
+      "bytes": 38249,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-good-good-1024.png",
+      "sha256": "badd9af6e3a36775ee2f62f7931947584b83492b2c55b495bc30fae37040226d",
+      "bytes": 632768,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-good-good-200.png",
+      "sha256": "67c838a76e0a0461f511e0e58fb5e8140082ad4574e55e373223616d86b61a3b",
+      "bytes": 36925,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-rare-rare-1024.png",
+      "sha256": "65d46846205978b032d5a5160a9e5d2f9f202faa8651cafaf1ebf5e604fae508",
+      "bytes": 480398,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-armor-resistance-rare-rare-200.png",
+      "sha256": "332a155bb0c142d53d0881cb295d3b64e7a6557f48c4d2b914107359e863d9d7",
+      "bytes": 30193,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-common-common-1024.png",
+      "sha256": "a8ab74bb0990f50469a0293563393ce1dc7de36621cfae50c8a068791e3b9316",
+      "bytes": 611475,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-common-common-200.png",
+      "sha256": "0a2805a11bb43910b9de0af79c737309c95146b88ea402c855bf7f5b443f8e46",
+      "bytes": 36335,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-epic-epic-1024.png",
+      "sha256": "d5aead269b8275dd296d09542351ed86239b6af1617ffd2b79cd0ec01ac1eb9e",
+      "bytes": 607650,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-epic-epic-200.png",
+      "sha256": "3eb0c9be5c1c1334361e12b5996a54589c299a469a43ffc5e2f2af6a1e1a0996",
+      "bytes": 36566,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-good-good-1024.png",
+      "sha256": "25ce28b419b51ea31a2d19f80d9e9ebbec95993a75af12b57fb83464cae01be2",
+      "bytes": 587998,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-good-good-200.png",
+      "sha256": "b18772ed36292a6badf8c71f348bba26f9351c5789848db099b1a33e146da8eb",
+      "bytes": 35270,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-rare-rare-1024.png",
+      "sha256": "0f40f798bd5246a0627ac9734939abce1f80071c2fff67dd54a8f4e44403f742",
+      "bytes": 459803,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-rare-rare-200.png",
+      "sha256": "952c299a7e1013f2c45bcb02d41249e06d0207837b0a13dd51b25e86197a8f88",
+      "bytes": 27947,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-common-common-1024.png",
+      "sha256": "bebfdf19fd9de24f79b330da3cb8a9e8215c27db911f943fe3d5999cf51b565c",
+      "bytes": 575324,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-common-common-200.png",
+      "sha256": "28f4a122ece7cd208400b3d81dd5d39de0fe1373eac55b4caeb96d807a2379d1",
+      "bytes": 36257,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-epic-epic-1024.png",
+      "sha256": "6dd7abdbe35203d2aadcfcc67d60876a05e7b4f9d293eec1015f5ea71ffbec2c",
+      "bytes": 565842,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-epic-epic-200.png",
+      "sha256": "929db02432271a6ae07945e14aad7fd8f19671e0e5e809bf9fe846bde6f6d375",
+      "bytes": 36141,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-good-good-1024.png",
+      "sha256": "e04ceddb5829ff1aabafecb2414a47834f940ae3dba3ad0362410703259d5d56",
+      "bytes": 563229,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-good-good-200.png",
+      "sha256": "697ea4484daf1c368bc758ab5035ac0df9a8dfe52a0b2aca0df6742187f70afc",
+      "bytes": 35765,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-rare-rare-1024.png",
+      "sha256": "beac68a9b37f09f680294cb63ec2bf6deca90a7e468545fdaad0935dfc172aac",
+      "bytes": 424218,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-attack-speed-haste-rare-rare-200.png",
+      "sha256": "a5a8da9495399cc937258d9ee993ead62fe06908a38271825a59c84e2d2ce774",
+      "bytes": 27709,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-common-common-1024.png",
+      "sha256": "5536333f3a08517064e7c15c6a3a345f802df17c9b890dcc64435a47313c664a",
+      "bytes": 627959,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-common-common-200.png",
+      "sha256": "f6d61cca0557ded5b6fbdd6c5f99315e370c029dfcca2751716dc696a5456f28",
+      "bytes": 37432,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-epic-epic-1024.png",
+      "sha256": "ca7bcd053a3bd4062cb283d8790c3fc649fd4b51b125ea1e57b82bcfec477477",
+      "bytes": 636566,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-epic-epic-200.png",
+      "sha256": "89f9f6089ac6332bd135affa9a1566c2f34e0c0d9cdd66a596679567902bf2b6",
+      "bytes": 37370,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-good-good-1024.png",
+      "sha256": "64ba5ad17405da65afe2010ff0968569cf7a5b9038f680a96c9a90f358348362",
+      "bytes": 600120,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-good-good-200.png",
+      "sha256": "31aec3496d29d187729acf760baeb4a6f441b871e9e8fcb8db34d554b974ba30",
+      "bytes": 36069,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-rare-rare-1024.png",
+      "sha256": "e56586e4f5bf0935a50bd16a767171344bc77bf44759dd4671fe71132b9f0b28",
+      "bytes": 500003,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-gold-cultivation-rare-rare-200.png",
+      "sha256": "84b4d03c8048b22c3e5e8b5bbd240c3167d672702a508dff2024a11b642b3463",
+      "bytes": 29395,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-common-common-1024.png",
+      "sha256": "014c5b48cccea8b6e39a1bc168769a8d6a0614a4f044ca3771d825a7335f1560",
+      "bytes": 583461,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-common-common-200.png",
+      "sha256": "662ebaa90843bba2d187d98e7f3bfc46193da4c519539038bb7710404ac94d31",
+      "bytes": 35452,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-epic-epic-1024.png",
+      "sha256": "869684024424c1032e564f69bea72c2d48f6ac3f864c50ca2c9a3df7febca50b",
+      "bytes": 592284,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-epic-epic-200.png",
+      "sha256": "1e32d0160d5b28175c774ed918ee9d6bbea9c30976fe6bdc5a229c5e0f9d4632",
+      "bytes": 36204,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-good-good-1024.png",
+      "sha256": "5ce2b3b2ff0a964aa4774a84fd7cb02bc021ca7f2c40401963e43084cb5f4803",
+      "bytes": 563866,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-good-good-200.png",
+      "sha256": "bc2a410fb2470605a8e26ff5942096a869cec24a1fb334c1e228701b67b26c72",
+      "bytes": 34938,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-rare-rare-1024.png",
+      "sha256": "9f554b67f4ab8e0e9b4e298a6de888fd1d7243cb807885dd18c45d4abb98cdf2",
+      "bytes": 464378,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-health-rare-rare-200.png",
+      "sha256": "536c3de807159e2e979588a869ee23ce0045d1393cbcedd623a310ff42e33ba8",
+      "bytes": 29000,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-common-common-1024.png",
+      "sha256": "edddf5875c20b6c3d7beda1699727eb2512e1a33bdfd2e00d868575f02135fe9",
+      "bytes": 697648,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-common-common-200.png",
+      "sha256": "323f66bd9e2e94fcab3ffd27f33807191e13cda72be25ab2022ebb85d76c4877",
+      "bytes": 45186,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-epic-epic-1024.png",
+      "sha256": "01eab3e13103a07b46d5f5bac6e7e058f5fcdafee13bad48026d4acb30907b46",
+      "bytes": 682576,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-epic-epic-200.png",
+      "sha256": "bcd1fc9756747839412f59e9c220278d77823610485a1fc453bd377e02a40d53",
+      "bytes": 44193,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-good-good-1024.png",
+      "sha256": "a6bed1ad871e5e112a934075c81c05d1c0863519c8393294b52299d9edd3a59f",
+      "bytes": 666821,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-good-good-200.png",
+      "sha256": "abb01e9029b51e3fc67dba563c7d95e3cf072d50bc087c2918d5c4ae24b1598c",
+      "bytes": 44836,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-rare-rare-1024.png",
+      "sha256": "87866684363976796f6a07cb9e658d762996c1faaa0b06aec951135ee236c191",
+      "bytes": 523540,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-brew-movement-speed-rare-rare-200.png",
+      "sha256": "708ec19aee41b83799d896c856c41acc579544ac3d3d022ab0db9d64451069ed",
+      "bytes": 35127,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-breakthrough-rare-1024.png",
+      "sha256": "f500ef0cb60029f9b036691189b6993bb41be7b777bab266f52c243e1e9096f0",
+      "bytes": 594097,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-breakthrough-rare-200.png",
+      "sha256": "dbf709d04c770a09bd68903a7eafe02770c8387d476635fcb4f5b2acc06a74ae",
+      "bytes": 33076,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-main_weapon-common-1024.png",
+      "sha256": "d21c7964df6b26768979db73e86c7365887760093379e82c63f98dcc299348d5",
+      "bytes": 641252,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-main_weapon-common-200.png",
+      "sha256": "9c355310ff2de24cd0154b11faed849469b7442ec5d578fe811a24abbc76a9c2",
+      "bytes": 33278,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-main_weapon-mystic-1024.png",
+      "sha256": "3c6e3d558e006280da5dd8bed99ae1f263c59d1e58dd71c91874ef7dcb9fcd59",
+      "bytes": 1588634,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-main_weapon-mystic-200.png",
+      "sha256": "5ab8af3c0a36583b0d69705c9f04223060683252df39243904bf11d0b0130946",
+      "bytes": 76899,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-sub_weapon-common-1024.png",
+      "sha256": "5d017b5016da82a4fc5dd27f6a45bae8064de2f0a5234a22cb3985487afa7d66",
+      "bytes": 477302,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-sub_weapon-common-200.png",
+      "sha256": "7793081a96653465ba24e8b6c44daeb4aeaffe3a0ebad5bb0ec885497b074fd5",
+      "bytes": 28060,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-sub_weapon-mystic-1024.png",
+      "sha256": "dc4f715daca2d54c87b5910b8660569389ea12a5a2082cca6afe262af749fcd5",
+      "bytes": 1762160,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_early-guard-sub_weapon-mystic-200.png",
+      "sha256": "626f9938f2b1e66f6e891f06f08932ec2ff2198a67f8745b6aea2bd18a374654",
+      "bytes": 86655,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-main_weapon-common-1024.png",
+      "sha256": "8ededb86c87599c8f39ab0e3449a52f19fc387ba7db4810f3c9f1ebf98ace30a",
+      "bytes": 744546,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-main_weapon-common-200.png",
+      "sha256": "7b40312a6a44122cabc4ba403c4444a9753b5f41705efbf036fab7c35183b1e1",
+      "bytes": 39141,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-main_weapon-mystic-1024.png",
+      "sha256": "a7c076e951d71502dcaade09f4516fd07ca904b36802ae65ca8173aedc28107e",
+      "bytes": 1637806,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-main_weapon-mystic-200.png",
+      "sha256": "c1125c695a717b6680b7a3aae51a721471cb1ed54dccec380bb4abc12daff73e",
+      "bytes": 79649,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-sub_weapon-common-1024.png",
+      "sha256": "1144f29ac866ae4bd3b58934d8a40148ee60e0d96fc2f5aa0a29bb5c1e77732b",
+      "bytes": 486064,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-sub_weapon-common-200.png",
+      "sha256": "c932ef4e45b61fd4f9cd9cf7257360e0d6f5522b0ccbf5218b411264b078761b",
+      "bytes": 28624,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-sub_weapon-mystic-1024.png",
+      "sha256": "69f93f291935ccd7419af2cff777a47b22473bb3eab4f8bf385661d6121b4a84",
+      "bytes": 1739776,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-jiedan_middle-guard-sub_weapon-mystic-200.png",
+      "sha256": "ebbf5cf34d1427ec15cfb8f75d4a7409b938a8d5e56d871bf60a933dbdde8142",
+      "bytes": 85534,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-lianqi-guard-main_weapon-common-1024.png",
+      "sha256": "bc3fb9b28b16b122ddfb2b5d6bad8b8ee00351884107d439c04f6ae58cf1ec64",
+      "bytes": 638144,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-lianqi-guard-main_weapon-common-200.png",
+      "sha256": "bc2680c468bafbbe040380e53fd638e91f3930b18d2dd18c162a12a10d8b2d2f",
+      "bytes": 31836,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-lianqi-guard-sub_weapon-common-1024.png",
+      "sha256": "c042f50e0092793d38c9a3271793240a01fc5591500ce0e81f2a3a9418572daa",
+      "bytes": 417841,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-lianqi-guard-sub_weapon-common-200.png",
+      "sha256": "9b8bd07e83dc0214e19f99e0f0a9ef2a18ac25a3591438ab2370741026879522",
+      "bytes": 23435,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_early-breakthrough_jade-good-1024.png",
+      "sha256": "3ebac0491bc05f3a48e3e6ba3db1e460aa12f990bdacb8aa2702934f6a3dbc30",
+      "bytes": 565327,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_early-breakthrough_jade-good-200.png",
+      "sha256": "67f9760f89a2b02366b1966cb6fb199eecb1395345b27c77d5822260cf5b77f2",
+      "bytes": 30667,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_early-guard-main_weapon-common-1024.png",
+      "sha256": "0a22c456f764c5d786f0aba22540fb5fd37cecb0b245587b35042a7a37b2afc8",
+      "bytes": 615189,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_early-guard-main_weapon-common-200.png",
+      "sha256": "d38d8bcc6aaf1d5f7d2e67091c0de459484dac02a71de7761151566b6097cd9d",
+      "bytes": 31410,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_early-guard-sub_weapon-common-1024.png",
+      "sha256": "efcfd4ae597a645ce3ae12a424613fcb37998eb3c3cb12de5e9c079ece6ee83b",
+      "bytes": 465690,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_early-guard-sub_weapon-common-200.png",
+      "sha256": "70f70d80084d7e4a8fde656d0aa0c2eed177251bffa6ce0b2aabd2756f05b0d3",
+      "bytes": 26482,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-main_weapon-common-1024.png",
+      "sha256": "9bc65de8e903aae661bf946c7de648465e3aa63ba2043ccf1743c714e5f17d6f",
+      "bytes": 833139,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-main_weapon-common-200.png",
+      "sha256": "d055e5185be8098cdb3c7f946b6a34f25bdcbb33979fc8798d2dd1b6261955d6",
+      "bytes": 43423,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-main_weapon-mystic-1024.png",
+      "sha256": "b8df08ac6f46acd9169e0b4fa75052111bc5fdc947e208954b9e74dd29bc9bc2",
+      "bytes": 1561156,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-main_weapon-mystic-200.png",
+      "sha256": "f24b0b293309dba99242d517b58542d6e9abc6a6feb14c72632fdabc61d488b4",
+      "bytes": 76377,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-sub_weapon-common-1024.png",
+      "sha256": "9a503408a845f09a040044034062664acac6287fbdbc318022d853037e0bcd9c",
+      "bytes": 565265,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-sub_weapon-common-200.png",
+      "sha256": "edb2b980cf3f072e9faa5a547327c7c8946a72a89b26440131214b8daff0a6db",
+      "bytes": 31832,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-sub_weapon-mystic-1024.png",
+      "sha256": "9fec2a0c510954512c8d9ff4078cf164f1110431c98a001789fa286d1219c8db",
+      "bytes": 1728565,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_late-guard-sub_weapon-mystic-200.png",
+      "sha256": "7a25d12a441df82468b19c7381e5abe0ae9317faceee546de5ee2051262f4e87",
+      "bytes": 83787,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-main_weapon-common-1024.png",
+      "sha256": "3cfc5ad2137ea7dc9969f86da77fc7332de6f26a2bc126bd806b50352d7f84bc",
+      "bytes": 647805,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-main_weapon-common-200.png",
+      "sha256": "7a7a44e0cbc6450be55445f91b4ae2869aa38339ea6f79d3cecd354537d165e4",
+      "bytes": 35062,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-main_weapon-mystic-1024.png",
+      "sha256": "60eda5f37d541f9a9489b7cd2e01d65f4edacf46ffe957bab796d4d4bbeec0c1",
+      "bytes": 1620147,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-main_weapon-mystic-200.png",
+      "sha256": "8fc42995344af95a651f837c9ce52495c562f8e101be4430cd9cf96c82a00228",
+      "bytes": 79387,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-sub_weapon-common-1024.png",
+      "sha256": "4aeb550267ef2c5effdf3cfacd98af115c963e39354d7c385b14c1d2f550ade7",
+      "bytes": 570821,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-sub_weapon-common-200.png",
+      "sha256": "00af8ab868d4655435b190d6fcb0064884dd44ff36c28dad0967c43405f8a830",
+      "bytes": 33289,
+      "width": 200,
+      "height": 200
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-sub_weapon-mystic-1024.png",
+      "sha256": "8a6b0b9b78bb8816b586135a57f665c84d8aa1368f23df5df897801831ae4470",
+      "bytes": 1692473,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "assets/generated/steam-item-zhuji_middle-guard-sub_weapon-mystic-200.png",
+      "sha256": "6748f741a0d2bc84b8ef9435c65abe158b8fe58b383c915884cebe9925bc9b97",
+      "bytes": 83264,
+      "width": 200,
+      "height": 200
+    }
+  ]
+}
